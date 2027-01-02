@@ -29,7 +29,7 @@ jobs:
           token: ${{ steps.generate-token.outputs.token }}
       
       - name: Setup Deno
-        uses: jdx/mise-action@a5ec3d509d64a7ab52a24d42140b1d69468bb72d # v5
+        uses: jdx/mise-action@bc30249b41c81d3b2b854c6d75811b645312ae9f # v5
             
       - name: Update Deno lock file in deno/
         run: deno install --frozen=false
